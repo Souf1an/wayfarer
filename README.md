@@ -50,6 +50,14 @@ If Resend rejects a message, the visitor sees an error and the server log shows 
 
 The inquiry email is written in English, with the package's English name and the visitor's site language. Replying to it replies to the visitor.
 
+## Deployment
+
+The site is hosted on Vercel at https://wayfarer-sable-phi.vercel.app, connected to the GitHub repository.
+
+- Production deploys from the `main` branch: every push to `main` updates the live site. Other branches get preview deployments, which require a Vercel login.
+- Environment variables are set in Vercel → Project → Settings → Environment Variables. `NEXT_PUBLIC_SITE_URL` is set for production; the three Resend variables are not set yet, so the live form reports that email is not configured.
+- After changing an environment variable, redeploy for it to take effect.
+
 ## Structure
 
 ```
