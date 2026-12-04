@@ -75,7 +75,7 @@ src/
 
 ## Notes
 
-- **Language:** URLs are prefixed (`/fr`, `/en`, `/ar`). New visitors get French regardless of browser language; a chosen language is kept in the `NEXT_LOCALE` cookie for one year.
+- **Language:** URLs are prefixed (`/fr`, `/en`, `/ar`). New visitors get their browser's preferred language when it is French, English or Arabic, and French otherwise. A language chosen with the switcher is kept in the `NEXT_LOCALE` cookie for one year and takes precedence.
 - **Theme:** follows the system by default. The header switch (inside the menu on narrow phones) saves a light or dark choice in the browser; switching back to match the system resumes following it. Theme-aware colours are in `app/globals.css`.
 - **Images:** served by the Unsplash CDN through a custom `next/image` loader. Photographs are used under the [Unsplash License](https://unsplash.com/license).
 - **Spam protection:** same-origin check, size limit, honeypot field, minimum fill time and an in-memory rate limit. The rate limit is per server instance and trusts `x-forwarded-for`, so a public deployment should sit behind a host that sets that header, ideally with a platform firewall rule.
