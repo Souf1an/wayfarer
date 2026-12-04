@@ -1,26 +1,142 @@
 @import "tailwindcss";
 
+@theme {
+  --color-ivory: #f2eee6;
+  --color-sand: #d3c2a4;
+  --color-olive: #3b4030;
+  --color-ink: #17140f;
+
+  /* Theme-aware colours: light value, then dark value. */
+  --color-page: light-dark(#f2eee6, #12100c);
+  --color-fg: light-dark(#17140f, #ede7db);
+  --color-surface: light-dark(#e7dfd0, #242019);
+  --color-muted: light-dark(#5d574c, #b3aa99);
+  --color-accent: light-dark(#7a5a38, #c9a373);
+  --color-alert: light-dark(#9b2c1d, #f29282);
+  /* Dark editorial bands, lifted slightly in dark mode so they still separate. */
+  --color-band: light-dark(#17140f, #1e1b15);
+}
+
+/* Follows the system until the visitor picks a theme with the switch. */
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ff-display: var(--font-bodoni), "Bodoni MT", Didot, serif;
+  --ff-body: var(--font-instrument), system-ui, sans-serif;
+  --header: 4rem;
+  --rail: 0rem;
+}
+@media (min-width: 64rem) {
+  :root { --header: 4.5rem; --rail: 4.5rem; }
+}
+html:lang(ar) {
+  --ff-display: var(--font-amiri), serif;
+  --ff-body: var(--font-plex-arabic), var(--font-instrument), sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@layer base {
+  html { scroll-padding-top: calc(var(--header) + 1rem); }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    background: var(--color-page);
+    color: var(--color-fg);
+    font-family: var(--ff-body);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--color-sand); color: var(--color-ink); }
+  *, ::before, ::after { border-color: color-mix(in srgb, currentColor 18%, transparent); }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer components {
+  .display {
+    font-family: var(--ff-display);
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    /* Caps the optical size so Bodoni hairlines survive at headline sizes. */
+    font-variation-settings: "opsz" 18;
+    font-optical-sizing: none;
+    text-wrap: balance;
+  }
+  .d-xl { font-size: clamp(2.9rem, 8.6vw, 9rem); line-height: 0.9; }
+  .d-l { font-size: clamp(2.35rem, 6vw, 6rem); }
+  .d-m { font-size: clamp(1.85rem, 3.4vw, 3.25rem); line-height: 1.02; }
+  .d-s { font-size: clamp(1.3rem, 1.9vw, 1.75rem); line-height: 1.12; letter-spacing: 0.01em; }
+  html:lang(ar) .display { line-height: 1.3; letter-spacing: 0; font-weight: 700; }
+  html:lang(ar) .d-xl { font-size: clamp(3rem, 8vw, 8rem); line-height: 1.25; }
+
+  .lead { font-size: clamp(1.05rem, 1.35vw, 1.25rem); line-height: 1.7; max-width: 38rem; }
+  .gutter { padding-inline: clamp(1.25rem, 4vw, 4rem); }
+  .section { padding-block: clamp(4.5rem, 9vw, 9rem); }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: space-between; gap: 2rem;
+    min-height: 3.5rem; padding-inline: 1.5rem; border: 1px solid currentColor;
+    font-size: 0.95rem; font-weight: 500; cursor: pointer;
+    transition: background-color 0.35s, color 0.35s, border-color 0.35s;
+  }
+  .btn svg { transition: translate 0.35s; flex: none; }
+  .btn:hover svg { translate: 0.3rem 0; }
+  [dir="rtl"] .btn svg { scale: -1 1; }
+  [dir="rtl"] .btn:hover svg { translate: -0.3rem 0; }
+  .btn:hover { background: var(--color-fg); border-color: var(--color-fg); color: var(--color-page); }
+  .btn-solid { background: var(--color-sand); border-color: var(--color-sand); color: var(--color-ink); }
+  .btn-light:hover { background: var(--color-ivory); border-color: var(--color-ivory); color: var(--color-ink); }
+  .btn:disabled { opacity: 0.6; cursor: wait; }
+
+  .zoom img { transition: scale 1.1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .zoom-parent:hover .zoom img, .zoom-parent:focus-within .zoom img { scale: 1.045; }
+
+  .link-line {
+    background: linear-gradient(currentColor, currentColor) no-repeat left bottom / 0 1px;
+    transition: background-size 0.35s;
+  }
+  .link-line:hover, .link-line:focus-visible { background-size: 100% 1px; }
+  [dir="rtl"] .link-line { background-position: right bottom; }
+
+  .field {
+    width: 100%; min-height: 3.25rem; background: transparent; border: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-fg) 45%, transparent);
+    border-radius: 0; padding: 0.6rem 0; font-size: 1.05rem; color: var(--color-fg);
+  }
+  .field:focus { border-bottom-color: var(--color-fg); }
+  .field option { background: var(--color-page); color: var(--color-fg); }
+
+  /* Theme switch: positioned by CSS so it is right before JavaScript loads. */
+  .theme-knob { transition: translate 0.3s; }
+  .theme-moon { display: none; }
+  .field[aria-invalid="true"] { border-bottom: 2px solid var(--color-alert); }
+
+  .dropcap:not(:lang(ar))::first-letter {
+    float: inline-start; font-family: var(--ff-display); font-size: 4.2rem;
+    line-height: 0.85; padding-inline-end: 0.6rem; padding-top: 0.35rem;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+:root[data-theme="dark"] .theme-knob { translate: 1.25rem 0; }
+:root[data-theme="dark"][dir="rtl"] .theme-knob { translate: -1.25rem 0; }
+:root[data-theme="dark"] .theme-sun { display: none; }
+:root[data-theme="dark"] .theme-moon { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-knob { translate: 1.25rem 0; }
+  :root:not([data-theme])[dir="rtl"] .theme-knob { translate: -1.25rem 0; }
+  :root:not([data-theme]) .theme-sun { display: none; }
+  :root:not([data-theme]) .theme-moon { display: block; }
+}
+
+@keyframes page-enter { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter { animation: page-enter 0.7s ease both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal-img, .parallax { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
