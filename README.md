@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WAYFARER
 
-## Getting Started
+*Go beyond the expected.* A portfolio website for a fictional premium travel company, in French (default), English and Arabic (right-to-left).
 
-First, run the development server:
+## Run it
+
+Requires Node.js 20.9 or later (developed on Node 26).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Production:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Checks:
 
-## Learn More
+```bash
+npx next typegen && npx tsc --noEmit
+npm run lint
+```
 
-To learn more about Next.js, take a look at the following resources:
+The site runs without any environment variables. In that case the inquiry form says that email delivery is not configured and does not report success.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Environment variables
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Copy `.env.example` to `.env.local` and restart the server.
 
-## Deploy on Vercel
+| Variable | Purpose |
+| --- | --- |
+| `RESEND_API_KEY` | Resend API key. Server only. |
+| `RESEND_FROM_EMAIL` | Sender, for example `WAYFARER <inquiries@yourdomain.com>`. |
+| `WAYFARER_INQUIRY_EMAIL` | Inbox that receives inquiries. |
+| `NEXT_PUBLIC_SITE_URL` | Optional. Public URL used in canonical and Open Graph tags. Set before building. |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Configure Resend
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Create an account at [resend.com](https://resend.com).
+2. **Verify a sending domain** (Domains → Add Domain) and add the DNS records Resend shows. Resend only sends from a verified domain.
+   For a first test without a domain, set `RESEND_FROM_EMAIL=onboarding@resend.dev`. Resend then only delivers to the email address of your own Resend account, so `WAYFARER_INQUIRY_EMAIL` must be that address.
+3. Create an API key (API Keys → Create).
+4. Put the three values in `.env.local` (or in your host's environment settings), restart, and send a test inquiry.
+
+If Resend rejects a message, the visitor sees an error and the server log shows the reason.
+
+The inquiry email is written in English, with the package's English name and the visitor's site language. Replying to it replies to the visitor.
+
+## Structure
+
+```
+src/
+  app/[locale]/        six pages, root layout, not-found, error
+  app/api/inquiry/     Route Handler for the form
+  components/          layout, navigation, home, experiences, destinations,
+                       journal, contact, motion, ui
+  content/             brand, navigation, images, packages/, journal/,
+                       destinations, team, types
+  i18n/                locale routing and message loading
+  messages/            interface text: fr.json, en.json, ar.json
+  lib/                 validation, rate limit, email/, metadata, image loader
+  proxy.ts             locale redirects
+```
+
+## Editing content
+
+- **Packages:** facts (price, days, group size, image) are in `content/packages/base.ts`; text is in `fr.ts`, `en.ts`, `ar.ts` beside it.
+- **Articles:** `content/journal/`, same pattern.
+- **Photographs:** `content/images.ts`, with alt text in three languages.
+- **Contact details and social links:** `content/brand.ts`.
+
+## Notes
+
+- **Language:** URLs are prefixed (`/fr`, `/en`, `/ar`). New visitors get French regardless of browser language; a chosen language is kept in the `NEXT_LOCALE` cookie for one year.
+- **Theme:** follows the system by default. The header switch (inside the menu on narrow phones) saves a light or dark choice in the browser; switching back to match the system resumes following it. Theme-aware colours are in `app/globals.css`.
+- **Images:** served by the Unsplash CDN through a custom `next/image` loader. Photographs are used under the [Unsplash License](https://unsplash.com/license).
+- **Spam protection:** same-origin check, size limit, honeypot field, minimum fill time and an in-memory rate limit. The rate limit is per server instance and trusts `x-forwarded-for`, so a public deployment should sit behind a host that sets that header, ideally with a platform firewall rule.
+- **UI primitives:** dialogs are shadcn-style wrappers around Radix Dialog, written by hand.
+
+## Before any real-world use
+
+All company details, people, prices and itineraries are fictional. Replace the contact details (`.example` address, fiction-reserved phone number) and the social links, which currently point to platform home pages. Have the French and Arabic copy proofread by native speakers.

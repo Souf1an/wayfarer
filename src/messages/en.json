@@ -1,0 +1,263 @@
+{
+  "nav": {
+    "home": "Home",
+    "experiences": "Experiences",
+    "destinations": "Destinations",
+    "about": "About",
+    "journal": "Journal",
+    "contact": "Contact",
+    "menu": "Menu",
+    "open": "Open menu",
+    "close": "Close menu",
+    "primary": "Main navigation",
+    "plan": "Plan a journey",
+    "skip": "Skip to content",
+    "language": "Language",
+    "homeLink": "WAYFARER home",
+    "darkMode": "Dark mode"
+  },
+  "meta": {
+    "siteDescription": "Premium experiential travel: curated multi-day journeys for couples and small groups.",
+    "home": "Go beyond the expected",
+    "experiences": "Experiences",
+    "destinations": "Destinations",
+    "about": "About",
+    "journal": "Journal",
+    "contact": "Contact",
+    "experiencesDescription": "Eight curated journeys across expeditions, cultural journeys, private escapes and retreats.",
+    "destinationsDescription": "Morocco, Chile, Japan, Italy, the Maldives, Indonesia and Switzerland.",
+    "aboutDescription": "How WAYFARER designs journeys, what we value and who plans them.",
+    "journalDescription": "Notes on landscapes, culture and travelling well.",
+    "contactDescription": "Tell us about the journey you have in mind."
+  },
+  "home": {
+    "heroTitle": "Go beyond the expected",
+    "heroText": "Carefully organised journeys for couples and small groups of friends who want more than a list of sights.",
+    "heroCount": "Eight journeys across seven countries",
+    "heroCta": "Explore experiences",
+    "introTitle": "Fewer places. Seen properly.",
+    "introText": "WAYFARER designs multi-day journeys where the accommodation, the people you meet and the way you move between them are chosen together. We leave room in each day, because the moment you remember is rarely the one that was timed to the minute.",
+    "introCta": "Read our story",
+    "featuredTitle": "Journeys to begin with",
+    "featuredCta": "See all eight experiences",
+    "destinationsTitle": "Where we go",
+    "destinationsText": "Seven countries we plan in detail.",
+    "destinationsCta": "Explore destinations",
+    "philosophyTitle": "What makes a WAYFARER journey",
+    "principles": {
+      "itineraries": {
+        "title": "Thoughtful itineraries",
+        "text": "A route with a shape: arrival, a high point, and time to take it in."
+      },
+      "stays": {
+        "title": "Distinctive accommodation",
+        "text": "Small houses, lodges and camps chosen for their sense of place."
+      },
+      "expertise": {
+        "title": "Local expertise",
+        "text": "Guides and hosts who live where they take you."
+      },
+      "groups": {
+        "title": "Small groups",
+        "text": "From two travellers to ten, never a coach."
+      },
+      "detail": {
+        "title": "Attention to detail",
+        "text": "Transfers, tables and timings settled before you leave home."
+      }
+    },
+    "galleryTitle": "Along the way",
+    "journalTitle": "From the journal",
+    "journalCta": "All articles",
+    "ctaTitle": "Your next journey",
+    "ctaText": "Tell us when you would like to travel and with whom. We will take it from there.",
+    "ctaButton": "Discover the journeys",
+    "ctaSecondary": "Write to us"
+  },
+  "package": {
+    "category": {
+      "expedition": "Expedition",
+      "cultural": "Cultural Journey",
+      "escape": "Private Escape",
+      "retreat": "Retreat"
+    },
+    "categoryPlural": {
+      "expedition": "Expeditions",
+      "cultural": "Cultural Journeys",
+      "escape": "Private Escapes",
+      "retreat": "Retreats"
+    },
+    "days": "{count, plural, one {# day} other {# days}}",
+    "group": "{min} to {max} travellers",
+    "from": "From",
+    "perPerson": "per person",
+    "view": "View journey",
+    "destination": "Destination",
+    "duration": "Duration",
+    "categoryLabel": "Category",
+    "price": "Price",
+    "groupSize": "Group size",
+    "highlights": "Highlights",
+    "itinerary": "Day by day",
+    "day": "Day {number}",
+    "accommodation": "Accommodation",
+    "transport": "Transport",
+    "included": "Included",
+    "excluded": "Not included",
+    "inquire": "Inquire about this journey",
+    "close": "Close",
+    "priceNote": "Indicative price in USD per person, based on two sharing. Dates and availability are confirmed in writing after your inquiry."
+  },
+  "experiences": {
+    "title": "Experiences",
+    "intro": "Eight predefined journeys. Choose one, tell us your dates, and we send you the booking details.",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "results": "{count, plural, one {# journey} other {# journeys}}",
+    "destinationFilter": "Showing journeys in {country}",
+    "clear": "Show all journeys",
+    "empty": "No journey matches both filters."
+  },
+  "destinations": {
+    "title": "Destinations",
+    "intro": "Seven places we know how to arrange well, from the sand of southern Morocco to the lakes of the Bernese Oberland.",
+    "journeys": "Journeys here",
+    "viewAll": "See these in Experiences",
+    "indexLabel": "Jump to a destination"
+  },
+  "about": {
+    "title": "Travel with intention",
+    "intro": "A travel company built around a short collection of journeys, planned with care for couples and small groups.",
+    "storyTitle": "Our story",
+    "story": [
+      "WAYFARER began with a simple frustration: good journeys took weeks of research, and organised ones too often felt like they could be anywhere.",
+      "We set out to offer a small number of journeys, each planned as carefully as one we would take ourselves. Rather than a catalogue of hundreds of options, there are eight, and we can explain why every night of each one is there."
+    ],
+    "philosophyTitle": "Our philosophy",
+    "philosophy": "A place deserves more than a glance. Go with someone who knows it, stay somewhere that belongs there, and leave time unplanned.",
+    "differentTitle": "What makes us different",
+    "different": [
+      {
+        "title": "A short collection",
+        "text": "Eight journeys we can describe in detail, instead of endless combinations."
+      },
+      {
+        "title": "Stated clearly",
+        "text": "Each journey lists its transport, accommodation, inclusions and exclusions before you ask."
+      },
+      {
+        "title": "A person to talk to",
+        "text": "Your inquiry is read and answered by someone who plans the journeys."
+      }
+    ],
+    "approachTitle": "Our approach to travel",
+    "approach": [
+      {
+        "title": "You inquire",
+        "text": "Choose a journey and share your dates and who is coming."
+      },
+      {
+        "title": "We confirm",
+        "text": "We check what is possible and reply with details and conditions."
+      },
+      {
+        "title": "We prepare",
+        "text": "You receive practical notes, timings and contacts before departure."
+      },
+      {
+        "title": "You travel",
+        "text": "Hosts and guides meet you, and we remain reachable."
+      }
+    ],
+    "valuesTitle": "Our values",
+    "values": [
+      {
+        "title": "Respect",
+        "text": "For homes, places of worship and fragile landscapes."
+      },
+      {
+        "title": "Candour",
+        "text": "About weather, effort levels and what a price covers."
+      },
+      {
+        "title": "Restraint",
+        "text": "Less in each day, so that each thing counts."
+      },
+      {
+        "title": "Care",
+        "text": "For the traveller and for the people who welcome them."
+      }
+    ],
+    "teamTitle": "The people planning",
+    "ctaTitle": "Come with us",
+    "ctaButton": "Explore experiences"
+  },
+  "journal": {
+    "title": "Journal",
+    "intro": "Notes on landscapes, tables and the pleasure of not rushing.",
+    "read": "Read the article",
+    "minutes": "{count} min read",
+    "close": "Close article"
+  },
+  "contact": {
+    "title": "Tell us where",
+    "intro": "Share a journey, a rough date and who is travelling. An inquiry is not a booking and no payment is taken on this site.",
+    "detailsTitle": "Reach us",
+    "email": "Email",
+    "phone": "Telephone",
+    "studio": "Studio",
+    "studioValue": "Paris, by appointment",
+    "follow": "Follow",
+    "formTitle": "Your inquiry",
+    "fields": {
+      "name": "Full name",
+      "email": "Email address",
+      "package": "Travel package",
+      "packagePlaceholder": "Choose a journey",
+      "undecided": "I have not decided yet",
+      "dates": "Preferred travel dates",
+      "datesHint": "For example: mid-April 2027, or 3 to 10 May",
+      "travellers": "Number of travellers",
+      "message": "Additional message",
+      "optional": "optional"
+    },
+    "submit": "Send inquiry",
+    "sending": "Sending your inquiry",
+    "successTitle": "Inquiry sent",
+    "successText": "Thank you. Your inquiry has been sent and we will reply by email.",
+    "another": "Send another inquiry",
+    "errors": {
+      "name": "Enter your full name (2 to 100 characters).",
+      "email": "Enter a valid email address, such as name@example.com.",
+      "package": "Choose a journey, or say you have not decided.",
+      "dates": "Tell us roughly when you would like to travel.",
+      "travellers": "Enter a number from 1 to 12.",
+      "message": "Keep the message under 2,000 characters.",
+      "summary": "Check the highlighted fields and send again.",
+      "not_configured": "Your inquiry was not sent: email delivery is not configured on this website yet. Please write to us at the address shown on this page.",
+      "delivery_failed": "Your inquiry was not sent because the email service did not accept it. Try again in a few minutes, or write to us directly.",
+      "rate_limited": "Too many attempts. Wait a few minutes and try again.",
+      "rejected": "Your inquiry was not sent. Reload the page and try again.",
+      "network": "Your inquiry was not sent. Check your connection and try again."
+    }
+  },
+  "footer": {
+    "description": "Curated multi-day journeys for couples and small groups. Premium, unhurried and organised with care.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "follow": "Follow",
+    "language": "Language",
+    "rights": "© {year} WAYFARER. All rights reserved.",
+    "fiction": "WAYFARER is a fictional company created for a design portfolio."
+  },
+  "notFound": {
+    "title": "This path ends here",
+    "text": "The page you asked for does not exist.",
+    "cta": "Return home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "The page could not be displayed.",
+    "retry": "Try again"
+  }
+}
