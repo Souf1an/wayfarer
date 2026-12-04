@@ -1,0 +1,263 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "experiences": "Expériences",
+    "destinations": "Destinations",
+    "about": "À propos",
+    "journal": "Journal",
+    "contact": "Contact",
+    "menu": "Menu",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "primary": "Navigation principale",
+    "plan": "Préparer un voyage",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "homeLink": "Accueil WAYFARER",
+    "darkMode": "Mode sombre"
+  },
+  "meta": {
+    "siteDescription": "Voyages d’exception : des itinéraires de plusieurs jours, pensés pour les couples et les petits groupes.",
+    "home": "Allez au-delà de l’attendu",
+    "experiences": "Expériences",
+    "destinations": "Destinations",
+    "about": "À propos",
+    "journal": "Journal",
+    "contact": "Contact",
+    "experiencesDescription": "Huit voyages : expéditions, voyages culturels, évasions privées et retraites.",
+    "destinationsDescription": "Maroc, Chili, Japon, Italie, Maldives, Indonésie et Suisse.",
+    "aboutDescription": "Comment WAYFARER conçoit ses voyages, ses valeurs et son équipe.",
+    "journalDescription": "Notes sur les paysages, les cultures et l’art de bien voyager.",
+    "contactDescription": "Parlez-nous du voyage que vous avez en tête."
+  },
+  "home": {
+    "heroTitle": "Allez au-delà de l’attendu",
+    "heroText": "Des voyages soigneusement organisés pour les couples et les petits groupes d’amis qui veulent davantage qu’une liste de monuments.",
+    "heroCount": "Huit voyages dans sept pays",
+    "heroCta": "Voir les expériences",
+    "introTitle": "Moins de lieux. Mieux vécus.",
+    "introText": "WAYFARER compose des voyages de plusieurs jours où l’hébergement, les rencontres et la manière de se déplacer sont choisis ensemble. Nous laissons de l’air dans chaque journée, car le moment dont on se souvient est rarement celui qui était minuté.",
+    "introCta": "Notre histoire",
+    "featuredTitle": "Pour commencer",
+    "featuredCta": "Voir les huit expériences",
+    "destinationsTitle": "Nos destinations",
+    "destinationsText": "Sept pays que nous préparons dans le détail.",
+    "destinationsCta": "Explorer les destinations",
+    "philosophyTitle": "Ce qui fait un voyage WAYFARER",
+    "principles": {
+      "itineraries": {
+        "title": "Des itinéraires pensés",
+        "text": "Un parcours qui a une forme : l’arrivée, un sommet, puis le temps de le savourer."
+      },
+      "stays": {
+        "title": "Des hébergements singuliers",
+        "text": "Petites maisons, lodges et campements choisis pour leur ancrage dans le lieu."
+      },
+      "expertise": {
+        "title": "Une expertise locale",
+        "text": "Des guides et des hôtes qui vivent là où ils vous emmènent."
+      },
+      "groups": {
+        "title": "De petits groupes",
+        "text": "De deux à dix voyageurs, jamais en autocar."
+      },
+      "detail": {
+        "title": "Le sens du détail",
+        "text": "Transferts, tables et horaires réglés avant votre départ."
+      }
+    },
+    "galleryTitle": "En chemin",
+    "journalTitle": "Dans le journal",
+    "journalCta": "Tous les articles",
+    "ctaTitle": "Votre prochain voyage",
+    "ctaText": "Dites-nous quand et avec qui vous souhaitez partir. Nous nous occupons de la suite.",
+    "ctaButton": "Découvrir les voyages",
+    "ctaSecondary": "Nous écrire"
+  },
+  "package": {
+    "category": {
+      "expedition": "Expédition",
+      "cultural": "Voyage culturel",
+      "escape": "Évasion privée",
+      "retreat": "Retraite"
+    },
+    "categoryPlural": {
+      "expedition": "Expéditions",
+      "cultural": "Voyages culturels",
+      "escape": "Évasions privées",
+      "retreat": "Retraites"
+    },
+    "days": "{count, plural, one {# jour} other {# jours}}",
+    "group": "De {min} à {max} voyageurs",
+    "from": "À partir de",
+    "perPerson": "par personne",
+    "view": "Voir le voyage",
+    "destination": "Destination",
+    "duration": "Durée",
+    "categoryLabel": "Catégorie",
+    "price": "Prix",
+    "groupSize": "Taille du groupe",
+    "highlights": "Temps forts",
+    "itinerary": "Jour après jour",
+    "day": "Jour {number}",
+    "accommodation": "Hébergement",
+    "transport": "Transport",
+    "included": "Inclus",
+    "excluded": "Non inclus",
+    "inquire": "Se renseigner sur ce voyage",
+    "close": "Fermer",
+    "priceNote": "Prix indicatif en dollars américains par personne, sur la base de deux voyageurs partageant une chambre. Dates et disponibilités sont confirmées par écrit après votre demande."
+  },
+  "experiences": {
+    "title": "Expériences",
+    "intro": "Huit voyages prêts à partir. Choisissez, indiquez vos dates, et nous vous envoyons les modalités de réservation.",
+    "filterLabel": "Filtrer par catégorie",
+    "all": "Tout",
+    "results": "{count, plural, one {# voyage} other {# voyages}}",
+    "destinationFilter": "Voyages pour la destination : {country}",
+    "clear": "Voir tous les voyages",
+    "empty": "Aucun voyage ne correspond à ces deux filtres."
+  },
+  "destinations": {
+    "title": "Destinations",
+    "intro": "Sept lieux que nous savons bien organiser, des sables du sud marocain aux lacs de l’Oberland bernois.",
+    "journeys": "Nos voyages ici",
+    "viewAll": "Les voir dans Expériences",
+    "indexLabel": "Aller à une destination"
+  },
+  "about": {
+    "title": "Voyager avec intention",
+    "intro": "Une maison de voyages construite autour d’une collection courte, préparée avec soin pour les couples et les petits groupes.",
+    "storyTitle": "Notre histoire",
+    "story": [
+      "WAYFARER est né d’une frustration simple : un beau voyage demandait des semaines de recherches, et les voyages organisés auraient trop souvent pu se dérouler n’importe où.",
+      "Nous avons voulu proposer peu de voyages, chacun préparé comme celui que nous ferions nous-mêmes. Pas un catalogue de centaines d’options : huit, et nous pouvons expliquer la raison de chaque nuit."
+    ],
+    "philosophyTitle": "Notre philosophie",
+    "philosophy": "Un lieu mérite mieux qu’un coup d’œil. Partez avec quelqu’un qui le connaît, dormez dans une maison qui lui ressemble et gardez du temps libre.",
+    "differentTitle": "Ce qui nous distingue",
+    "different": [
+      {
+        "title": "Une collection courte",
+        "text": "Huit voyages que nous pouvons décrire en détail, au lieu de combinaisons sans fin."
+      },
+      {
+        "title": "Dit clairement",
+        "text": "Chaque voyage indique transport, hébergement, inclusions et exclusions avant même que vous le demandiez."
+      },
+      {
+        "title": "Un interlocuteur",
+        "text": "Votre demande est lue par une personne qui conçoit les voyages et qui vous répond."
+      }
+    ],
+    "approachTitle": "Notre façon de voyager",
+    "approach": [
+      {
+        "title": "Vous demandez",
+        "text": "Choisissez un voyage, indiquez vos dates et qui vous accompagne."
+      },
+      {
+        "title": "Nous confirmons",
+        "text": "Nous vérifions ce qui est possible et répondons avec les détails et conditions."
+      },
+      {
+        "title": "Nous préparons",
+        "text": "Vous recevez notes pratiques, horaires et contacts avant le départ."
+      },
+      {
+        "title": "Vous partez",
+        "text": "Hôtes et guides vous accueillent, et nous restons joignables."
+      }
+    ],
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      {
+        "title": "Respect",
+        "text": "Des maisons, des lieux de culte et des paysages fragiles."
+      },
+      {
+        "title": "Franchise",
+        "text": "Sur la météo, l’effort demandé et ce que couvre un prix."
+      },
+      {
+        "title": "Mesure",
+        "text": "Moins dans chaque journée, pour que chaque chose compte."
+      },
+      {
+        "title": "Attention",
+        "text": "Au voyageur comme à ceux qui l’accueillent."
+      }
+    ],
+    "teamTitle": "Celles et ceux qui préparent",
+    "ctaTitle": "Partez avec nous",
+    "ctaButton": "Voir les expériences"
+  },
+  "journal": {
+    "title": "Journal",
+    "intro": "Des notes sur les paysages, les tables et le plaisir de ne pas se presser.",
+    "read": "Lire l’article",
+    "minutes": "{count} min de lecture",
+    "close": "Fermer l’article"
+  },
+  "contact": {
+    "title": "Dites-nous où",
+    "intro": "Indiquez un voyage, une période et qui part. Une demande n’est pas une réservation, et aucun paiement n’est effectué sur ce site.",
+    "detailsTitle": "Nous joindre",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "studio": "Bureau",
+    "studioValue": "Paris, sur rendez-vous",
+    "follow": "Nous suivre",
+    "formTitle": "Votre demande",
+    "fields": {
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "package": "Voyage",
+      "packagePlaceholder": "Choisissez un voyage",
+      "undecided": "Je n’ai pas encore choisi",
+      "dates": "Dates souhaitées",
+      "datesHint": "Par exemple : mi-avril 2027, ou du 3 au 10 mai",
+      "travellers": "Nombre de voyageurs",
+      "message": "Message complémentaire",
+      "optional": "facultatif"
+    },
+    "submit": "Envoyer la demande",
+    "sending": "Envoi de votre demande",
+    "successTitle": "Demande envoyée",
+    "successText": "Merci. Votre demande a bien été envoyée et nous vous répondrons par e-mail.",
+    "another": "Envoyer une autre demande",
+    "errors": {
+      "name": "Saisissez votre nom complet (2 à 100 caractères).",
+      "email": "Saisissez une adresse e-mail valide, par exemple nom@exemple.com.",
+      "package": "Choisissez un voyage, ou indiquez que vous hésitez encore.",
+      "dates": "Indiquez à peu près quand vous souhaitez partir.",
+      "travellers": "Saisissez un nombre de 1 à 12.",
+      "message": "Le message doit faire moins de 2 000 caractères.",
+      "summary": "Vérifiez les champs signalés puis renvoyez.",
+      "not_configured": "Votre demande n’a pas été envoyée : l’envoi d’e-mails n’est pas encore configuré sur ce site. Écrivez-nous à l’adresse indiquée sur cette page.",
+      "delivery_failed": "Votre demande n’a pas été envoyée : le service d’e-mail ne l’a pas acceptée. Réessayez dans quelques minutes ou écrivez-nous directement.",
+      "rate_limited": "Trop de tentatives. Patientez quelques minutes avant de réessayer.",
+      "rejected": "Votre demande n’a pas été envoyée. Rechargez la page et réessayez.",
+      "network": "Votre demande n’a pas été envoyée. Vérifiez votre connexion et réessayez."
+    }
+  },
+  "footer": {
+    "description": "Des voyages de plusieurs jours pour les couples et les petits groupes : exigeants, sans hâte et organisés avec soin.",
+    "explore": "Explorer",
+    "contact": "Contact",
+    "follow": "Nous suivre",
+    "language": "Langue",
+    "rights": "© {year} WAYFARER. Tous droits réservés.",
+    "fiction": "WAYFARER est une entreprise fictive créée pour un portfolio de design."
+  },
+  "notFound": {
+    "title": "Le chemin s’arrête ici",
+    "text": "La page demandée n’existe pas.",
+    "cta": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Un problème est survenu",
+    "text": "La page n’a pas pu s’afficher.",
+    "retry": "Réessayer"
+  }
+}
