@@ -88,6 +88,7 @@ src/
 - **Images:** served by the Unsplash CDN through a custom `next/image` loader. Photographs are used under the [Unsplash License](https://unsplash.com/license).
 - **Spam protection:** same-origin check, size limit, honeypot field, minimum fill time and an in-memory rate limit. The rate limit is per server instance and trusts `x-forwarded-for`, so a public deployment should sit behind a host that sets that header, ideally with a platform firewall rule.
 - **UI primitives:** dialogs are shadcn-style wrappers around Radix Dialog, written by hand.
+- **Deploys:** every push to `main` deploys to production on Vercel.
 
 ## Before any real-world use
 
